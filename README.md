@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=hiragana-trainer)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=hiragana-trainer)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=hiragana-trainer)
 <!-- links:end -->
 
 A free web app for learning the two Japanese kana syllabaries, Hiragana and Katakana.
@@ -66,6 +67,8 @@ The built files land in the `dist` directory.
 npm run test:run   # run the test suite once
 npm run lint       # lint the codebase
 ```
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=hiragana-trainer).
 
 ## How to Use
 
